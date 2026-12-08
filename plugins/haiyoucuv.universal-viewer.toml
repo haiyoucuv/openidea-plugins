@@ -1,6 +1,6 @@
 repository = "https://github.com/haiyoucuv/openidea-universal-viewer"
 
 [[versions]]
-version = "0.3.0"
-package = "https://github.com/haiyoucuv/openidea-universal-viewer/releases/download/v0.3.0/haiyoucuv.universal-viewer-0.3.0.oiplugin"
-sha256 = "40eac64cefde65281c61e10293d78d88ea695d2516dae2e546d2092620813324"
+version = "0.3.1"
+package = "https://github.com/haiyoucuv/openidea-universal-viewer/releases/download/v0.3.1/haiyoucuv.universal-viewer-0.3.1.oiplugin"
+sha256 = "ac64c653d51495a6b51d9c2bfedfbf9fda0a4fd5cb8b603e01d91b0f79b30cc5"
