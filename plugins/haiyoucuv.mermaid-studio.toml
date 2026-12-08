@@ -1,6 +1,6 @@
 repository = "https://github.com/haiyoucuv/openidea-mermaid-studio"
 
 [[versions]]
-version = "0.2.0"
-package = "https://github.com/haiyoucuv/openidea-mermaid-studio/releases/download/v0.2.0/haiyoucuv.mermaid-studio-0.2.0.oiplugin"
-sha256 = "1675b0fb143f633c43a9315f3e3f32bcafa77d26ee10c12c85d1960688b5375a"
+version = "0.3.0"
+package = "https://github.com/haiyoucuv/openidea-mermaid-studio/releases/download/v0.3.0/haiyoucuv.mermaid-studio-0.3.0.oiplugin"
+sha256 = "335f6e242c589418c660882af69d901983ec4288ab06024dbbd2c286457761bd"
