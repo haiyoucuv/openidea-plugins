@@ -1,0 +1,16 @@
+repository = "https://github.com/807756040706/GitCommitAuto-Rust"
+
+[[versions]]
+version = "1.0.0"
+package = "https://github.com/807756040706/GitCommitAuto-Rust/releases/download/v1.0.0/zhanghl.git-commit-auto-1.0.0.oiplugin"
+sha256 = "6c7a5316d59efdf5c742eacdf9b6dd68a9ba9c50b3303e920281150ac5d3e0e3"
+
+[[versions]]
+version = "1.0.2"
+package = "https://github.com/807756040706/GitCommitAuto-Rust/releases/download/v1.0.2/zhanghl.git-commit-auto-1.0.2.oiplugin"
+sha256 = "44cea541e8e4ea6d2a596049db4ef8e627e6cc0b2dc4b4454d0a5e545d0ce486"
+
+[[versions]]
+version = "1.1.0"
+package = "https://github.com/807756040706/GitCommitAuto-Rust/releases/download/v1.1.0/zhanghl.git-commit-auto-1.1.0.oiplugin"
+sha256 = "cf034b6e22625293b7ed4311106d9b8c50f1be17faa36641d79c692d618de7f4"
